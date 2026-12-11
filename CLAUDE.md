@@ -16,6 +16,7 @@ Project skills (in `.claude/skills/`) — load them at these moments, not after 
 - **install-anti-slop** — before updates to the vendored Oxlint rules in `tools/oxlint/anti-slop/`.
 
 Root commands: `bun run build | check | test | build:examples | test:examples` (they chain build order correctly).
+Keep `atom-svelte` and `form-svelte` versions aligned on minor or major bumps because `form-svelte` declares `atom-svelte` with a standard semver range instead of `workspace:*`.
 
 Code quality: `bun run lint` uses Oxlint. `bun run format:check` uses Oxfmt.
 For cleanup, run `bun run lint:fix`, then `bun run format`, then both checks.

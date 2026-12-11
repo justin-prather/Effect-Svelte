@@ -3,7 +3,7 @@
 Svelte 5 bindings for [`@lucas-barake/effect-form`](https://github.com/lucas-barake/effect-form),
 mirroring the API of `@lucas-barake/effect-form-react`.
 
-Requires Effect `^4.0.5`, effect-form `^1.1.1`, Svelte 5, and the matching `atom-svelte` workspace package.
+Requires Effect `^4.0.5`, effect-form `^1.1.1`, Svelte 5, and the `atom-svelte` peer dependency (`^0.1.0`).
 
 ## Migration from Effect v3
 
